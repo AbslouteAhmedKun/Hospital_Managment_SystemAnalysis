@@ -1,5 +1,5 @@
 # Clinic Appointment System: Class Diagram
-
+## Made by Ahmed Tamer
 This folder describes the class design for a clinic appointment system. The diagram file `clinic_24_class_diagram.drawio` contains 24 classes grouped into three clusters, with 25 relationships between them.
 
 Open the `.drawio` file in draw.io (app.diagrams.net) or the VS Code draw.io extension.
